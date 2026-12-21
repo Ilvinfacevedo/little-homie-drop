@@ -19,7 +19,7 @@ Es HTML, CSS y JavaScript puro. No necesita instalar nada ni compilar. La única
 ## Lo que falta
 
 - **Link del grupo de WhatsApp:** en `cd.js`, pon el link en `const WA = '';` (ej: `https://chat.whatsapp.com/XXXX`). Mientras esté vacío, el botón muestra un aviso de demo.
-- **Hora del drop (confirmada):** viernes 1 de enero de 2027 a las 8:00 PM, hora de RD (UTC-4). Si cambia, se cambia en `TARGET`, dentro de `cd.js`, y en el texto `Viernes 1 de enero · 8:00&nbsp;PM (hora&nbsp;RD)` de `index.html` (`&nbsp;` es un espacio que no deja cortar la línea ahí).
+- **Hora del drop (confirmada):** viernes 1 de enero de 2027 a las 8:00 PM, hora de RD (UTC-4). Si cambia, se cambia en `TARGET`, dentro de `cd.js`. La página ya no muestra la fecha en texto, solo el contador.
 - **Instagram:** la marca es Little Homie; su Instagram sería @littl3homie (falta confirmarlo).
 
 ## Probarlo
