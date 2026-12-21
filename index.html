@@ -1,24 +1,24 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#0a0a0a">
 <title>Little Homie drop 001</title>
 <meta name="claude:search" content="Página de una sola pantalla para el drop de una marca de streetwear. Una lata de spray se sacude y pinta un dibujo en una pared de graffiti; luego aparecen un contador regresivo y un botón para unirse a un grupo de WhatsApp. Es una landing tipo countdown o coming soon.">
 <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Archivo:wght@400;800;900&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;min-width:0}html,body{height:100%;margin:0;overflow:hidden}
-body{font:16px/1.4 Archivo,system-ui,sans-serif;color:#f3f1ea;background:radial-gradient(circle at 30% 20%,#3a3a3a,#161616 60%,#0a0a0a)}
+*{box-sizing:border-box;min-width:0}html,body{height:100%;margin:0;overflow:hidden}html{background:#0a0a0a;color-scheme:dark}
+body{font:16px/1.4 Archivo,system-ui,sans-serif;color:#f3f1ea;background:radial-gradient(circle at 30% 20%,#3a3a3a,#161616 60%,#0a0a0a);display:flex;flex-direction:column;height:100vh;height:100dvh}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
 
 <style>
 #wall{position:fixed;inset:0;width:100%;height:100%;transition:opacity 1.4s ease}
 #wall.done{opacity:.32}
-#can{position:fixed;left:0;top:0;width:58px;height:150px;pointer-events:none;opacity:0;transition:opacity .4s}
+#can{position:fixed;z-index:2;left:0;top:0;width:58px;height:150px;pointer-events:none;opacity:0;transition:opacity .4s}
 #can.on{opacity:1}
 #can svg{width:100%;height:100%;transform-origin:50% 60%}
 #can.shake svg{animation:shake .14s ease-in-out infinite alternate}
 @keyframes shake{from{transform:translateY(-14px) rotate(-12deg)}to{transform:translateY(14px) rotate(12deg)}}
 #can.spray svg{transform:rotate(-28deg)}
-#mist{position:fixed;width:70px;height:70px;margin:-35px 0 0 -35px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.35),rgba(255,255,255,0) 65%);pointer-events:none;opacity:0}
+#mist{position:fixed;z-index:2;width:70px;height:70px;margin:-35px 0 0 -35px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.35),rgba(255,255,255,0) 65%);pointer-events:none;opacity:0}
 #mist.on{opacity:1}
 </style>
 <canvas id="wall" aria-hidden="true"></canvas>
@@ -33,7 +33,9 @@ body{font:16px/1.4 Archivo,system-ui,sans-serif;color:#f3f1ea;background:radial-
 </svg></div>
 
 <style>
-main{position:relative;height:100vh;height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:max(20px,env(safe-area-inset-top)) 18px max(20px,env(safe-area-inset-bottom))}
+header{position:relative;z-index:1;display:flex;justify-content:center;padding:max(12px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) 12px max(18px,env(safe-area-inset-left));background:rgba(10,10,10,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+main{position:relative;flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:16px max(18px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left))}
+.mid{margin:auto 0}
 .logo{font-family:"Permanent Marker",cursive;font-size:clamp(34px,8vw,64px);color:#ff5c9a;text-shadow:3px 3px 0 #0a0a0a,0 0 18px rgba(255,92,154,.6);transform:rotate(-4deg)}
 .ui{opacity:0;transform:translateY(10px);transition:opacity 1s ease,transform 1s ease}
 .ui.on{opacity:1;transform:none}
@@ -49,8 +51,8 @@ h1{font-family:"Permanent Marker",cursive;font-weight:400;font-size:clamp(26px,6
 .ex{font-size:13px;opacity:.75;margin:8px 0 0}
 @media (orientation:landscape) and (max-height:500px){.logo{font-size:34px}h1{font-size:26px}.mid{gap:6px}.cd b{font-size:54px}.wa{padding:12px 24px}}
 </style>
+<header><div class="logo">Little Homie</div></header>
 <main>
-  <div class="logo">Little Homie</div>
   <div class="mid ui"><h1>Drop 001 ya viene</h1>
     <div class="cd"><div><b id="d">--</b><small>días</small></div><div><b id="h">--</b><small>horas</small></div><div><b id="m">--</b><small>min</small></div><div><b id="s">--</b><small>seg</small></div></div>
     <p id="when" class="when">Viernes 1 de enero · 8:00&nbsp;PM (hora&nbsp;RD)</p></div>
