@@ -1,17 +1,18 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#0a0a0a">
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#0c0705">
 <title>Little Homie drop 001</title>
 <meta name="claude:search" content="Página de una sola pantalla para el drop de una marca de streetwear. Una lata de spray se sacude y pinta un dibujo en una pared de graffiti; luego aparecen un contador regresivo y un botón para unirse a un grupo de WhatsApp. Es una landing tipo countdown o coming soon.">
 <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Archivo:wght@400;800;900&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;min-width:0}html,body{height:100%;margin:0;overflow:hidden}html{background:#0a0a0a;color-scheme:dark}
-body{font:16px/1.4 Archivo,system-ui,sans-serif;color:#f3f1ea;background:radial-gradient(circle at 30% 20%,#3a3a3a,#161616 60%,#0a0a0a);display:flex;flex-direction:column;height:100vh;height:100dvh}
+*{box-sizing:border-box;min-width:0}html,body{height:100%;margin:0;overflow:hidden}html{background:#0c0705;color-scheme:dark}
+body{font:16px/1.4 Archivo,system-ui,sans-serif;color:#f3f1ea;background:radial-gradient(circle at 50% 45%,#4a3214,#22150a 50%,#0c0705 85%);display:flex;flex-direction:column;height:100vh;height:100dvh}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
 
 <style>
 #wall{position:fixed;inset:0;width:100%;height:100%;transition:opacity 1.4s ease}
-#wall.done{opacity:.32}
+#wall.done{opacity:.42;animation:aura 4s ease-in-out 1.4s infinite}
+@keyframes aura{50%{opacity:.6}}
 #can{position:fixed;z-index:2;left:0;top:0;width:58px;height:150px;pointer-events:none;opacity:0;transition:opacity .4s}
 #can.on{opacity:1}
 #can svg{width:100%;height:100%;transform-origin:50% 60%}
@@ -25,36 +26,38 @@ body{font:16px/1.4 Archivo,system-ui,sans-serif;color:#f3f1ea;background:radial-
 <div id="mist" aria-hidden="true"></div>
 <div id="can" aria-hidden="true"><svg viewBox="0 0 58 150">
 <rect x="23" y="2" width="12" height="9" rx="2" fill="#ddd"/><rect x="26" y="0" width="6" height="4" rx="1" fill="#999"/>
-<path d="M12 30 Q29 8 46 30 Z" fill="#c9dc3c"/>
+<path d="M12 30 Q29 8 46 30 Z" fill="#f3e65a"/>
 <rect x="8" y="28" width="42" height="116" rx="8" fill="#ff5c9a"/>
 <rect x="8" y="62" width="42" height="34" fill="#0a0a0a"/>
-<text x="29" y="85" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="900" font-size="15" fill="#c9dc3c">LH</text>
+<text x="29" y="85" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="900" font-size="15" fill="#f3e65a">LH</text>
 <rect x="12" y="34" width="6" height="104" rx="3" fill="#fff" opacity=".35"/>
 </svg></div>
 
 <style>
-header{position:relative;z-index:1;display:flex;justify-content:center;padding:max(12px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) 12px max(18px,env(safe-area-inset-left));background:rgba(10,10,10,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+header{position:relative;z-index:1;display:flex;justify-content:center;padding:max(12px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) 12px max(18px,env(safe-area-inset-left));background:rgba(12,7,5,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 main{position:relative;flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:16px max(18px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left))}
 .mid{margin:auto 0}
 .logo{font-family:"Permanent Marker",cursive;font-size:clamp(34px,8vw,64px);color:#ff5c9a;text-shadow:3px 3px 0 #0a0a0a,0 0 18px rgba(255,92,154,.6);transform:rotate(-4deg)}
 .ui{opacity:0;transform:translateY(10px);transition:opacity 1s ease,transform 1s ease}
 .ui.on{opacity:1;transform:none}
 .mid{display:flex;flex-direction:column;align-items:center;gap:12px}
-h1{font-family:"Permanent Marker",cursive;font-weight:400;font-size:clamp(26px,6vw,44px);margin:0;color:#c9dc3c;text-shadow:2px 2px 0 #0a0a0a}
+h1{font-family:"Permanent Marker",cursive;font-weight:400;font-size:clamp(26px,6vw,44px);margin:0;color:#f3e65a;text-shadow:2px 2px 0 #0a0a0a}
 .cd{display:flex;gap:clamp(10px,4vw,28px)}
 .cd b{display:block;font-family:"Permanent Marker",cursive;font-weight:400;font-size:clamp(46px,13vw,100px);line-height:1;text-shadow:4px 4px 0 #ff5c9a,0 0 14px rgba(0,0,0,.8)}
-.cd small{font-weight:800;font-size:13px;color:#c9dc3c}
+.cd small{font-weight:800;font-size:13px;color:#f3e65a}
 .wa{display:inline-block;margin-top:6px;background:#ff5c9a;color:#0a0a0a;font-family:"Permanent Marker",cursive;font-size:28px;line-height:1;text-decoration:none;padding:14px 44px;border-radius:999px;box-shadow:3px 3px 0 #0a0a0a,0 0 18px rgba(255,92,154,.6)}
 .wa:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .wanote{display:block;margin-top:8px;font-size:13px}
-.ex{font-size:13px;opacity:.75;margin:8px 0 0}
-@media (orientation:landscape) and (max-height:500px){.logo{font-size:34px}h1{font-size:26px}.mid{gap:6px}.cd b{font-size:54px}.wa{font-size:22px;padding:10px 36px}}
+.quote{margin:0;max-width:24ch;text-wrap:balance;font-family:"Permanent Marker",cursive;font-size:clamp(20px,5vw,30px);line-height:1.2;text-shadow:2px 2px 0 #0a0a0a,0 0 12px rgba(0,0,0,.8)}
+.quote small{display:block;margin-top:6px;font-family:Archivo,system-ui,sans-serif;font-weight:800;font-size:13px;color:#f3e65a}
+@media (orientation:landscape) and (max-height:500px){.logo{font-size:34px}h1{font-size:26px}.mid{gap:6px}.cd b{font-size:54px}.wa{font-size:22px;padding:10px 36px}.quote{font-size:18px}.quote small{display:none}}
 </style>
 <header><div class="logo">Little Homie</div></header>
 <main>
   <div class="mid ui"><h1>Drop 001 ya viene</h1>
     <div class="cd"><div><b id="d">--</b><small>días</small></div><div><b id="h">--</b><small>horas</small></div><div><b id="m">--</b><small>min</small></div><div><b id="s">--</b><small>seg</small></div></div>
     <div><a class="wa" href="#" aria-label="Únete al grupo de WhatsApp">Únete</a></div></div>
+  <p class="quote ui">“Después de aquí no hay vuelta atrás.”<small>Gracias a Dios y a mis fanáticos. Esto es para ustedes.</small></p>
 </main>
 
 <script src="cd.js"></script>
@@ -64,19 +67,26 @@ h1{font-family:"Permanent Marker",cursive;font-weight:400;font-size:clamp(26px,6
   const can = document.getElementById('can'), mist = document.getElementById('mist');
   const ui = document.querySelectorAll('.ui');
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const img = new Image(); img.src = 'dibujo.webp';
-  let W, H, box, finished = false;
+  const img = new Image(); img.src = 'arte.webp';
+  let W, H, box, finished = false, src = img;
+  // bordes difuminados para que el arte se funda con el fondo
+  function feather(){
+    const c = document.createElement('canvas'), w = c.width = img.naturalWidth, h = c.height = img.naturalHeight, x = c.getContext('2d');
+    x.drawImage(img, 0, 0); x.globalCompositeOperation = 'destination-in';
+    const g = x.createRadialGradient(w/2, h*0.46, w*0.3, w/2, h*0.46, w*0.58);
+    g.addColorStop(0, '#000'); g.addColorStop(1, 'rgba(0,0,0,0)');
+    x.fillStyle = g; x.fillRect(0, 0, w, h); src = c;
+  }
 
   function size(){
     const r = devicePixelRatio || 1;
     W = innerWidth; H = innerHeight;
     cv.width = W*r; cv.height = H*r; ctx.setTransform(r,0,0,r,0,0);
     const ar = img.naturalWidth / img.naturalHeight || 0.6;
-    let h = H*0.86, w = h*ar;
-    if (w > W*0.94) { w = W*0.94; h = w/ar; }
+    const w = Math.min(H*0.8*ar, W*1.3), h = w/ar;
     box = {x:(W-w)/2, y:(H-h)/2, w, h};
   }
-  function full(){ ctx.clearRect(0,0,W,H); ctx.drawImage(img, box.x, box.y, box.w, box.h); }
+  function full(){ ctx.clearRect(0,0,W,H); ctx.drawImage(src, box.x, box.y, box.w, box.h); }
   function end(){
     finished = true; size(); full();
     cv.classList.add('done'); can.classList.remove('on','spray','shake'); mist.classList.remove('on');
@@ -94,7 +104,7 @@ h1{font-family:"Permanent Marker",cursive;font-weight:400;font-size:clamp(26px,6
       const px = x + Math.cos(a)*d, py = y + Math.sin(a)*d, pr = 0.6 + Math.random()*2.2;
       ctx.moveTo(px + pr, py); ctx.arc(px, py, pr, 0, 7);
     }
-    ctx.clip(); ctx.drawImage(img, box.x, box.y, box.w, box.h); ctx.restore();
+    ctx.clip(); ctx.drawImage(src, box.x, box.y, box.w, box.h); ctx.restore();
   }
   function run(){
     size();
@@ -107,8 +117,9 @@ h1{font-family:"Permanent Marker",cursive;font-weight:400;font-size:clamp(26px,6
       // 2) recorre el dibujo en zigzag pintándolo
       const R = Math.max(18, box.w*0.085), step = R*1.25;
       const pts = []; let row = 0;
-      for (let y = box.y + R*0.4; y < box.y + box.h; y += step, row++) {
-        const a = box.x + R*0.2, b = box.x + box.w - R*0.2;
+      const y0 = Math.max(box.y, 0), y1 = Math.min(box.y + box.h, H);
+      for (let y = y0 + R*0.4; y < y1; y += step, row++) {
+        const a = Math.max(box.x, 0) + R*0.2, b = Math.min(box.x + box.w, W) - R*0.2;
         pts.push(row % 2 ? [b, y] : [a, y], row % 2 ? [a, y] : [b, y]);
       }
       const segs = []; let total = 0;
@@ -131,7 +142,7 @@ h1{font-family:"Permanent Marker",cursive;font-weight:400;font-size:clamp(26px,6
       requestAnimationFrame(frame);
     }, 1500);
   }
-  img.onload = run;
+  img.onload = () => { feather(); run(); };
   img.onerror = () => ui.forEach(e => e.classList.add('on'));
   addEventListener('resize', () => { if (finished) { size(); full(); } });
 }

@@ -3,8 +3,8 @@
 Página de una sola pantalla, sin desplazamiento. Al abrirla:
 
 1. Una lata de spray aparece en el centro y se sacude (unos 1.5 s).
-2. La lata pinta en zigzag el dibujo de la camiseta sobre una pared de graffiti (unos 5 s).
-3. El dibujo queda tenue de fondo y aparecen el contador y el botón para unirse al grupo de WhatsApp.
+2. La lata pinta en zigzag el arte completo de Little Homie, con su aura amarilla (unos 5 s).
+3. El arte queda de fondo, brillando suave, y aparecen el contador, el botón «Únete» (grupo de WhatsApp) y su frase.
 
 Si el dispositivo tiene activado "reducir movimiento", sale directo el estado final, sin animación.
 
@@ -12,7 +12,7 @@ Si el dispositivo tiene activado "reducir movimiento", sale directo el estado fi
 
 - `index.html`: la página (estilos, animación de la lata y pintado en canvas).
 - `cd.js`: el contador y el botón de WhatsApp. **Aquí se cambian la fecha y el link.**
-- `dibujo.webp`: el dibujo de la camiseta recortado, con fondo transparente.
+- `arte.webp`: el arte completo (recortado de su publicación de Instagram). La página le difumina los bordes.
 
 Es HTML, CSS y JavaScript puro. No necesita instalar nada ni compilar. La única dependencia externa son las fuentes de Google Fonts (Permanent Marker y Archivo).
 
